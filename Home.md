@@ -1,0 +1,45 @@
+# Table of Contents
+1. [Drewpex Software Application](#Drewpex-Software-Application)
+1. [Document Scope](#Document-Scope)
+1. [Target Audience](#Target-Audience)
+1. [Prerequisite](#Prerequisite)
+1. [Task one how to set up teams](#Task-one-how-to-set-up-teams)
+
+# Drewpex Software Application
+This software application enables teams to collaborate and complete a series of tasks.
+
+## Document Scope 
+This document explains how to set up teams and manage various tasks using the Drepex software application. How to remove teams or tasks from the Drewpex application is not covered in this document.
+
+## Target Audience
+This document is intended for the following audience:
+* Organizations
+* Project managers
+* Team leaders
+* Work teams 
+* Individuals 
+
+## Prerequisite
+This document assumes that you have installed the software and set up an account there.
+
+# Task one how to set up teams
+Start by signing into the software.
+1. Select the sign in button
+1. Enter your email address or phone number.
+1. Copy and paste the code sent to your email address or phone number.
+1. Accept the terms and conditions, and click Next.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
