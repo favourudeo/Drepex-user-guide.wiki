@@ -5,7 +5,7 @@
 1. [Prerequisite](#Prerequisite)
 1. [Task one how to set up teams](#Task-one-how-to-set-up-teams)
 
-![Your paragraph text.png](https://github.com/favourudeo/Drepex-user-guide/blob/main/Your%20paragraph%20text.png)
+![Your paragraph text (1).png](https://github.com/favourudeo/Drepex-user-guide/blob/main/Your%20paragraph%20text%20(1).png)
 
 # Drewpex Software Application
 This software application enables teams to collaborate and complete a series of tasks.
