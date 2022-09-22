@@ -26,18 +26,20 @@ This document assumes that you have installed the software and set up an account
 
 # Task one how to set up teams
 ### Start by signing into the software.
-1. Select the sign in button
+1. Select the sign-in buttons.
 1. Enter your email address or phone number.
 1. Copy and paste the code sent to your email address or phone number.
-1. Accept the terms and conditions, and click Next.
+1. Accept the terms and conditions by clicking “Next”.
+
 
 ### Setting up teams 
 1. Click on the three horizontal lines in the upper right corner of your screen.
-1. Select my dashboard.
-1. Click on  the create.
+1. Select "My Dashboard."
+1. Click on the "create" icon.
 1. Enter the project's name in the name description field.
 1. Enter the team members' email addresses by clicking the "add person" button.
-1. To save a project, select the Save  button.
+1. To save a project, select the Save button.
+
 
 # Task two creating tasks
 
