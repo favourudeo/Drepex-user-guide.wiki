@@ -39,14 +39,14 @@ This document assumes that you have installed the software and set up an account
 1. Select "My Dashboard."
 1. Click on the "create" icon.
 1. Enter the project's name in the name description field.
-1. Enter the team members' email addresses by clicking the "add person" button.
+1. Enter the team member's email addresses by clicking the "add person" button.
 1. To save a project, select the Save button.
 
 
 # Task two creating tasks
 ## Start by creating tasks inside a project.
 1. Open the previous project that you created.
-1. Choose "Add Task" in the left hand corner of your screen.
+1. Choose "Add Task" in the left-hand corner of your screen.
 1. Enter the task's name, choose the start date, and specify the deadline.
 1. Save tasks by selecting the save button.
 
@@ -61,7 +61,7 @@ One project can have many tasks added to it. One of the key components to effici
 1. Enter the team member's email address or phone number .
 1. Click the “save button” to assign the task.
 
-By following the steps you've successfully assigned a task to team member(s).
+By following the steps you've successfully assigned a task to the team member(s).
 
 After reading this document, readers should be able to set up teams and handle tasks accordingly.
 
